@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "SDUI Mobile",
+    "slug": "sdui-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sdui.mobile"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.sdui.mobile"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "build": {
+        "output": "static"
+      },
+      "index.html": "./web/index.html"
+    },
+    "plugins": ["expo-router"]
+  }
+}

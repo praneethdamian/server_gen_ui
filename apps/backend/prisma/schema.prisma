@@ -1,0 +1,23 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Screen {
+  id          String   @id @default(uuid())
+  screenId    String   @unique
+  name        String
+  description String?
+  version     Int      @default(1)
+  published   Boolean  @default(false)
+  components  String   // Store the component array as JSON string
+  globalStyles String?  // Optional global styles as JSON string
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("screens")
+}
